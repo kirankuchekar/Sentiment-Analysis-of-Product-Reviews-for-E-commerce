@@ -2,7 +2,7 @@
 
 A natural language processing pipeline that classifies 568,454 Amazon Fine Food reviews as positive, neutral or negative, and compares two classification models. Group project for ADTA 5320 (Big Data Analytics), University of North Texas, Fall 2025.
 
-[Portfolio case study](https://kiran-portfolio.vercel.app/#sentiment)
+[Portfolio case study](https://kirankuchekar.vercel.app/#sentiment)
 
 **Tools:** Python, pandas, NLTK (stop words, lemmatization), scikit-learn (TF-IDF, Logistic Regression, Multinomial Naive Bayes, pipelines), matplotlib, seaborn, WordCloud
 **Data:** [Amazon Fine Food Reviews](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews) (Stanford SNAP), 568,454 reviews, 1999 to 2012
